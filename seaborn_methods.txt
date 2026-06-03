@@ -1,0 +1,50 @@
+Seaborn Commonly Used Methods and Functions:
+
+1.  seaborn.lineplot(x=None, y=None, data=None, **kwargs)
+    -   Attributes: x, y, data, hue, style, size, palette, linewidth,
+        markers
+2.  seaborn.barplot(x=None, y=None, data=None, **kwargs)
+    -   Attributes: x, y, data, hue, ci, capsize, palette, estimator,
+        errorbar
+3.  seaborn.scatterplot(x=None, y=None, data=None, **kwargs)
+    -   Attributes: x, y, data, hue, size, style, palette, legend
+4.  seaborn.histplot(data=None, x=None, y=None, **kwargs)
+    -   Attributes: data, x, y, bins, kde, hue, multiple, stat, element
+5.  seaborn.boxplot(x=None, y=None, data=None, **kwargs)
+    -   Attributes: x, y, data, hue, palette, width, fliersize,
+        linewidth
+6.  seaborn.violinplot(x=None, y=None, data=None, **kwargs)
+    -   Attributes: x, y, data, hue, split, inner, scale, bw, palette
+7.  seaborn.heatmap(data, **kwargs)
+    -   Attributes: data, vmin, vmax, cmap, annot, fmt, linewidths,
+        linecolor, cbar
+8.  seaborn.pairplot(data, **kwargs)
+    -   Attributes: data, hue, kind, diag_kind, palette, markers, corner
+9.  seaborn.jointplot(x=None, y=None, data=None, **kwargs)
+    -   Attributes: x, y, data, kind, hue, joint_kws, marginal_kws
+10. seaborn.catplot(x=None, y=None, data=None, **kwargs)
+    -   Attributes: x, y, data, hue, kind, col, row, estimator, ci,
+        palette
+
+
+10 Seaborn Basics Questions
+
+What is the difference between sns.barplot() and sns.countplot()?
+
+How do you add labels to cells in a sns.heatmap()?
+
+What does the hue parameter do in Seaborn plots?
+
+How is sns.catplot() different from sns.barplot()?
+
+What does sns.pairplot() show?
+
+How do you change the theme of all plots in Seaborn?
+
+What is the use of palette in Seaborn functions?
+
+What does the ci parameter mean in sns.lineplot() and sns.barplot()?
+
+How can you combine scatterplots with regression lines in Seaborn?
+
+What is the difference between sns.jointplot() and sns.lmplot()?
